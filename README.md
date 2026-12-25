@@ -27,7 +27,7 @@
   </a>
 </p>
 
-✦ Resumo
+###✦ Resumo
 
 Uma página única para apresentar a biografia da Red Saloon, a história e os instrumentos de cada integrante, a identidade visual da banda e seus canais de contato.
 
