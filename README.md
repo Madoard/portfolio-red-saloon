@@ -27,7 +27,7 @@
   </a>
 </p>
 
-###✦ Resumo
+### ✦ Resumo
 
 Uma página única para apresentar a biografia da Red Saloon, a história e os instrumentos de cada integrante, a identidade visual da banda e seus canais de contato.
 
@@ -35,7 +35,7 @@ O layout preserva a estética rock em tons de vinho, preto e vermelho e reorgani
 
 <p align="center">─────────────────────── · ───────────────────────</p>
 
-✦ Tecnologias
+### ✦ Tecnologias
 
 HTML5: estrutura semântica do site e conteúdo das seções.
 CSS3: identidade visual, composição responsiva, tipografia e estados de foco dos links.
@@ -44,14 +44,14 @@ Sem JavaScript: a página é estática e não exige dependências ou etapa de bu
 
 As fontes New Rocker e Manuale são carregadas do Google Fonts. A fonte Gamerock está incluída localmente em Fontes/.
 
-✦ Estrutura do Site
+### ✦ Estrutura do Site
 
 Biografia: apresentação da banda e prévia do ensaio.
 Integrantes: história, galeria, nomes e instrumentos dos músicos.
 Anatomia sonora: descrição das influências e do papel de cada integrante.
 Acompanhe a estrada: atalhos para WhatsApp, Instagram e busca da banda no Spotify.
 
-✦ Como Executar
+### ✦ Como Executar
 
 Tenha o Python 3 instalado.
 Na pasta do projeto, inicie um servidor local:
@@ -64,7 +64,7 @@ Não é necessário instalar pacotes ou compilar o projeto. Também é possível
 
 <p align="center">─────────────────────── · ───────────────────────</p>
 
-✦ Estrutura de Arquivos
+### ✦ Estrutura de Arquivos
 
 .
 ├── Elementos/          # Artes, fotografias e ícones SVG
@@ -74,7 +74,7 @@ Não é necessário instalar pacotes ou compilar o projeto. Também é possível
 ├── style.css           # Estilos e layout responsivo
 └── README.md
 
-✦ Responsividade
+### ✦ Responsividade
 
 Em telas de até 720 px, as seções passam para uma coluna, as imagens se ajustam à largura disponível e os links sociais permanecem alinhados e centralizados.
 
